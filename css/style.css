@@ -77,10 +77,61 @@ h2 {
   outline-offset: 3px;
 }
 
+.carta {
+  display: grid;
+  width: 100%;
+  height: 55vh;
+  min-height: 16rem;
+  max-height: 70vh;
+  margin: 0 0 1rem;
+  padding: 1.5rem;
+  place-items: center;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  border: 3px solid #c89d63;
+  border-radius: 1.25rem;
+  background: #30271d;
+  color: #fff8ed;
+  font: inherit;
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.55;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 220ms ease;
+}
+
+.carta.girata {
+  transform: rotateY(180deg);
+}
+
+.carta-testo {
+  display: block;
+  white-space: normal;
+  transition: transform 220ms ease;
+}
+
+.carta.girata .carta-testo {
+  transform: rotateY(-180deg);
+}
+
+.carta:focus-visible {
+  outline: 3px solid #f5d49e;
+  outline-offset: 4px;
+}
+
 .errore {
   padding: 1rem;
   border: 1px solid #ff8b8b;
   border-radius: 0.75rem;
   color: #ffb4b4;
   text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carta,
+  .carta-testo {
+    transition: none;
+  }
 }

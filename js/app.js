@@ -1,5 +1,8 @@
 const schermata = document.querySelector("#schermata");
+const prefissoMemoria = "a-carte-scoperte:viste:";
 let mazzi = [];
+const vistePerLivello = new Map();
+let memoriaDisponibile = true;
 
 function creaElemento(tag, testo, classe) {
   const elemento = document.createElement(tag);
@@ -17,6 +20,102 @@ function aggiungiPulsante(contenitore, testo, azione) {
   pulsante.type = "button";
   pulsante.addEventListener("click", azione);
   contenitore.append(pulsante);
+}
+
+function recordLivello(idLivello) {
+  if (vistePerLivello.has(idLivello)) {
+    return vistePerLivello.get(idLivello);
+  }
+
+  const record = { viste: new Set(), ultima: null };
+  if (memoriaDisponibile) {
+    try {
+      const valoreSalvato = window.localStorage.getItem(
+        `${prefissoMemoria}${idLivello}`
+      );
+      if (valoreSalvato !== null) {
+        const datiSalvati = JSON.parse(valoreSalvato);
+        const datiValidi =
+          datiSalvati !== null &&
+          typeof datiSalvati === "object" &&
+          !Array.isArray(datiSalvati) &&
+          Array.isArray(datiSalvati.viste) &&
+          datiSalvati.viste.every(
+            (id) => typeof id === "string" && id.length > 0
+          ) &&
+          (datiSalvati.ultima === null ||
+            (typeof datiSalvati.ultima === "string" &&
+              datiSalvati.ultima.length > 0));
+        if (!datiValidi) {
+          throw new Error("Dati delle carte viste non validi.");
+        }
+        record.viste = new Set(datiSalvati.viste);
+        record.ultima = datiSalvati.ultima;
+      }
+    } catch (errore) {
+      memoriaDisponibile = false;
+      console.warn("Memoria locale non disponibile; uso la memoria in pagina.", errore);
+    }
+  }
+
+  vistePerLivello.set(idLivello, record);
+  return record;
+}
+
+function salvaRecord(idLivello, record) {
+  vistePerLivello.set(idLivello, record);
+  if (!memoriaDisponibile) {
+    return;
+  }
+
+  try {
+    window.localStorage.setItem(
+      `${prefissoMemoria}${idLivello}`,
+      JSON.stringify({
+        viste: Array.from(record.viste),
+        ultima: record.ultima
+      })
+    );
+  } catch (errore) {
+    memoriaDisponibile = false;
+    console.warn("Memoria locale non disponibile; uso la memoria in pagina.", errore);
+  }
+}
+
+function segnaVista(idLivello, domanda) {
+  const record = recordLivello(idLivello);
+  record.viste.add(domanda.id);
+  record.ultima = domanda.id;
+  salvaRecord(idLivello, record);
+}
+
+function scegliDomanda(livello) {
+  const domande = Array.isArray(livello.domande) ? livello.domande : [];
+  if (domande.length === 0) {
+    return null;
+  }
+
+  const record = recordLivello(livello.id);
+  let disponibili = domande.filter(
+    (domanda) => !record.viste.has(domanda.id)
+  );
+
+  if (disponibili.length === 0) {
+    record.viste.clear();
+    salvaRecord(livello.id, record);
+    disponibili = domande;
+  }
+
+  if (record.viste.size === 0 && domande.length > 1) {
+    const senzaUltima = disponibili.filter(
+      (domanda) => domanda.id !== record.ultima
+    );
+    if (senzaUltima.length > 0) {
+      disponibili = senzaUltima;
+    }
+  }
+
+  return disponibili[Math.floor(Math.random() * disponibili.length)];
 }
 
 function impostaHash(hash, sostituisci = false) {
@@ -108,7 +207,39 @@ function mostraSchermata() {
     });
   } else {
     contenuto.append(creaElemento("h2", percorso.livello.nome));
-    contenuto.append(creaElemento("p", "Carte in arrivo", "sottotitolo"));
+    const domandaIniziale = scegliDomanda(percorso.livello);
+    if (!domandaIniziale) {
+      contenuto.append(
+        creaElemento("p", "Nessuna domanda disponibile.", "sottotitolo")
+      );
+    } else {
+      let domandaCorrente = domandaIniziale;
+      let girata = false;
+      const testoCarta = creaElemento("span", "Tocca per girare", "carta-testo");
+      const carta = creaElemento("button", null, "carta");
+      carta.type = "button";
+      carta.setAttribute("aria-pressed", "false");
+      carta.append(testoCarta);
+      carta.addEventListener("click", () => {
+        if (girata) {
+          return;
+        }
+        girata = true;
+        segnaVista(percorso.livello.id, domandaCorrente);
+        testoCarta.textContent = domandaCorrente.testo;
+        carta.classList.add("girata");
+        carta.setAttribute("aria-pressed", "true");
+      });
+      contenuto.append(carta);
+      aggiungiPulsante(contenuto, "Cambia carta", () => {
+        segnaVista(percorso.livello.id, domandaCorrente);
+        domandaCorrente = scegliDomanda(percorso.livello);
+        girata = false;
+        testoCarta.textContent = "Tocca per girare";
+        carta.classList.remove("girata");
+        carta.setAttribute("aria-pressed", "false");
+      });
+    }
     aggiungiPulsante(contenuto, "Torna ai livelli", () => {
       tornaIndietro(`#livelli/${encodeURIComponent(percorso.mazzo.id)}`);
     });
