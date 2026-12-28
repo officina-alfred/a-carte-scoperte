@@ -1,6 +1,7 @@
 const schermata = document.querySelector("#schermata");
 const prefissoMemoria = "a-carte-scoperte:viste:";
 let mazzi = [];
+const domandePerLivello = new Map();
 const vistePerLivello = new Map();
 let memoriaDisponibile = true;
 
@@ -90,7 +91,7 @@ function segnaVista(idLivello, domanda) {
 }
 
 function scegliDomanda(livello) {
-  const domande = Array.isArray(livello.domande) ? livello.domande : [];
+  const domande = domandePerLivello.get(livello.id) || [];
   if (domande.length === 0) {
     return null;
   }
@@ -166,9 +167,10 @@ function leggiPercorso() {
   return null;
 }
 
-function mostraErrore() {
+function mostraErrore(errore) {
+  console.error("Errore nel caricamento dei dati:", errore);
   schermata.replaceChildren(
-    creaElemento("p", "Impossibile caricare i dati delle domande.", "errore")
+    creaElemento("p", errore.message, "errore")
   );
 }
 
@@ -251,25 +253,98 @@ function mostraSchermata() {
 window.addEventListener("popstate", mostraSchermata);
 window.addEventListener("hashchange", mostraSchermata);
 
-fetch("data/domande.json")
-  .then((risposta) => {
-    if (!risposta.ok) {
-      throw new Error(`Caricamento JSON non riuscito: ${risposta.status}`);
-    }
-    return risposta.json();
-  })
-  .then((dati) => {
-    if (!Array.isArray(dati.mazzi) || dati.mazzi.length === 0) {
-      throw new Error("Il file JSON non contiene mazzi validi.");
-    }
-    mazzi = dati.mazzi;
-    if (!window.location.hash) {
-      impostaHash("#mazzi", true);
-    } else {
-      mostraSchermata();
-    }
-  })
-  .catch((errore) => {
-    console.error("Errore nel caricamento dei dati:", errore);
-    mostraErrore();
+async function caricaJson(file) {
+  let risposta;
+  try {
+    risposta = await fetch(file);
+  } catch (errore) {
+    throw new Error(`${file}: ${errore.message}`);
+  }
+  if (!risposta.ok) {
+    throw new Error(`${file}: errore HTTP ${risposta.status}.`);
+  }
+
+  try {
+    return await risposta.json();
+  } catch {
+    throw new Error(`${file}: JSON non valido.`);
+  }
+}
+
+function indiceValido(indice) {
+  return (
+    indice !== null &&
+    typeof indice === "object" &&
+    Array.isArray(indice.mazzi) &&
+    indice.mazzi.length > 0 &&
+    indice.mazzi.every(
+      (mazzo) =>
+        mazzo !== null &&
+        typeof mazzo === "object" &&
+        typeof mazzo.id === "string" &&
+        mazzo.id.length > 0 &&
+        typeof mazzo.nome === "string" &&
+        mazzo.nome.length > 0 &&
+        Array.isArray(mazzo.livelli) &&
+        mazzo.livelli.every(
+          (livello) =>
+            livello !== null &&
+            typeof livello === "object" &&
+            typeof livello.id === "string" &&
+            livello.id.length > 0 &&
+            typeof livello.nome === "string" &&
+            livello.nome.length > 0 &&
+            typeof livello.file === "string" &&
+            livello.file.length > 0
+        )
+    )
+  );
+}
+
+function domandeValide(domande) {
+  return (
+    Array.isArray(domande) &&
+    domande.every(
+      (domanda) =>
+        domanda !== null &&
+        typeof domanda === "object" &&
+        !Array.isArray(domanda) &&
+        typeof domanda.id === "string" &&
+        domanda.id.trim().length > 0 &&
+        typeof domanda.testo === "string" &&
+        domanda.testo.trim().length > 0
+    )
+  );
+}
+
+async function caricaDati() {
+  const fileIndice = "data/domande.json";
+  const indice = await caricaJson(fileIndice);
+  if (!indiceValido(indice)) {
+    throw new Error(`${fileIndice}: indice non valido.`);
+  }
+
+  const livelli = indice.mazzi.flatMap((mazzo) => mazzo.livelli);
+  const contenuti = await Promise.all(
+    livelli.map(async (livello) => {
+      const domande = await caricaJson(livello.file);
+      if (!domandeValide(domande)) {
+        throw new Error(`${livello.file}: formato non valido.`);
+      }
+      return [livello.id, domande];
+    })
+  );
+
+  mazzi = indice.mazzi;
+  contenuti.forEach(([idLivello, domande]) => {
+    domandePerLivello.set(idLivello, domande);
   });
+
+  if (!window.location.hash) {
+    impostaHash("#mazzi", true);
+  } else {
+    mostraSchermata();
+  }
+}
+
+caricaDati().catch(mostraErrore);

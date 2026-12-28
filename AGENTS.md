@@ -13,7 +13,6 @@ Gioco di carte con domande da discutere a voce, per uso personale del proprietar
 - Il livello 3 ammette domande personali senza filtri.
 - Una carta si gira al tocco; si può cambiare carta o tornare ai livelli.
 - Le domande non si ripetono finché il mazzo non è esaurito.
-- Il cuore salva i preferiti sul telefono.
 - La struttura deve poter accogliere nuovi mazzi, livelli e domande.
 - Le domande saranno originali e verranno sviluppate in seguito.
 
@@ -21,7 +20,9 @@ Gioco di carte con domande da discutere a voce, per uso personale del proprietar
 
 - HTML, CSS e JavaScript senza framework; PWA utilizzabile offline.
 - Pubblicazione su GitHub Pages; niente database né cloud; costo zero.
-- Le domande sono in `data/domande.json`. Ogni domanda ha un id fisso, che non va mai riutilizzato.
+- `data/domande.json` contiene l'indice dei mazzi e dei livelli; ogni livello indica il proprio file di domande.
+- Le domande sono in sei file separati: `data/due-1.json`, `data/due-2.json`, `data/due-3.json`, `data/gruppo-1.json`, `data/gruppo-2.json` e `data/gruppo-3.json`. Ogni file contiene un array di domande con `id` e `testo`.
+- Ogni domanda ha un id fisso, che non va mai riutilizzato.
 - Usare sempre percorsi relativi: il sito sarà pubblicato nella sottocartella `/a-carte-scoperte/`.
 
 ## Struttura dei file
@@ -35,6 +36,12 @@ AGENTS.md
 css/style.css
 js/app.js
 data/domande.json
+data/due-1.json
+data/due-2.json
+data/due-3.json
+data/gruppo-1.json
+data/gruppo-2.json
+data/gruppo-3.json
 icone/
 docs/STATO.md
 ```
