@@ -8,27 +8,358 @@
           "id": "due-1",
           "nome": "Aggancio",
           "domande": [
-            { "id": "due-1-001", "testo": "Domanda di prova due-1-001" },
-            { "id": "due-1-002", "testo": "Domanda di prova due-1-002" },
-            { "id": "due-1-003", "testo": "Domanda di prova due-1-003" }
+            {
+              "id": "due-1-004",
+              "testo": "Mare d'inverno o montagna d'estate?"
+            },
+            {
+              "id": "due-1-005",
+              "testo": "Qual è il tuo piccolo vizio a tavola?"
+            },
+            {
+              "id": "due-1-006",
+              "testo": "Che cosa ti fa ridere anche quando non dovrebbe?"
+            },
+            {
+              "id": "due-1-007",
+              "testo": "Sei più da notte fonda o da mattina presto?"
+            },
+            {
+              "id": "due-1-008",
+              "testo": "Quale talento inutile puoi vantare?"
+            },
+            {
+              "id": "due-1-009",
+              "testo": "Qual è la canzone che canti solo quando sei da solo?"
+            },
+            {
+              "id": "due-1-010",
+              "testo": "Cosa ordini quando vuoi fare bella figura?"
+            },
+            {
+              "id": "due-1-011",
+              "testo": "Se domani fosse libero, come lo passeresti?"
+            },
+            {
+              "id": "due-1-012",
+              "testo": "Dolce o salato per chiudere una serata?"
+            },
+            {
+              "id": "due-1-013",
+              "testo": "Quale film hai visto troppe volte?"
+            },
+            {
+              "id": "due-1-014",
+              "testo": "Qual è la tua scusa preferita per arrivare in ritardo?"
+            },
+            {
+              "id": "due-1-015",
+              "testo": "Che soprannome non vorresti mai ricevere?"
+            },
+            {
+              "id": "due-1-016",
+              "testo": "Partiresti stasera senza sapere la destinazione?"
+            },
+            {
+              "id": "due-1-017",
+              "testo": "Quale piccola mania potrei scoprire presto?"
+            },
+            {
+              "id": "due-1-018",
+              "testo": "Che profumo ti mette subito di buon umore?"
+            },
+            {
+              "id": "due-1-019",
+              "testo": "Qual è la combinazione di cibo più strana che ti piace davvero?"
+            },
+            {
+              "id": "due-1-020",
+              "testo": "Se dovessi scegliere un solo film da rivedere per il resto dell'anno, quale sarebbe?"
+            },
+            {
+              "id": "due-1-021",
+              "testo": "Qual è la tua regola non scritta per un viaggio riuscito?"
+            },
+            {
+              "id": "due-1-022",
+              "testo": "Qual è la tua green flag immediata quando conosci qualcuno?"
+            },
+            {
+              "id": "due-1-023",
+              "testo": "Che cosa ordini sempre anche quando giuri che proverai qualcosa di nuovo?"
+            },
+            {
+              "id": "due-1-024",
+              "testo": "Quale città o posto ti è rimasto più addosso dopo un viaggio?"
+            },
+            {
+              "id": "due-1-025",
+              "testo": "C'è un dettaglio banale che ti fa subito sorridere in una giornata no?"
+            }
           ]
         },
         {
           "id": "due-2",
           "nome": "Intesa",
           "domande": [
-            { "id": "due-2-001", "testo": "Domanda di prova due-2-001" },
-            { "id": "due-2-002", "testo": "Domanda di prova due-2-002" },
-            { "id": "due-2-003", "testo": "Domanda di prova due-2-003" }
+            {
+              "id": "due-2-004",
+              "testo": "Qual è la prima cosa che hai notato di me?"
+            },
+            {
+              "id": "due-2-005",
+              "testo": "Che impressione pensi di fare a chi non ti conosce?"
+            },
+            {
+              "id": "due-2-006",
+              "testo": "Con quale gesto si capisce che qualcuno ti piace?"
+            },
+            {
+              "id": "due-2-007",
+              "testo": "Se stasera potessimo andare ovunque, dove mi porteresti?"
+            },
+            {
+              "id": "due-2-008",
+              "testo": "Qual è il complimento che non ti stanca mai?"
+            },
+            {
+              "id": "due-2-009",
+              "testo": "Cosa ti fa perdere interesse in pochi secondi?"
+            },
+            {
+              "id": "due-2-010",
+              "testo": "Fai tu la prima mossa o aspetti?"
+            },
+            {
+              "id": "due-2-011",
+              "testo": "Quale canzone metteresti per creare l'atmosfera giusta?"
+            },
+            {
+              "id": "due-2-012",
+              "testo": "Cosa di te si scopre solo al secondo appuntamento?"
+            },
+            {
+              "id": "due-2-013",
+              "testo": "Quale dettaglio di una persona ti attira senza che lo ammetta?"
+            },
+            {
+              "id": "due-2-014",
+              "testo": "Che cosa hai pensato di me ma non hai ancora detto?"
+            },
+            {
+              "id": "due-2-015",
+              "testo": "Come si capisce che sei in imbarazzo?"
+            },
+            {
+              "id": "due-2-016",
+              "testo": "Quale sarebbe la nostra serata perfetta?"
+            },
+            {
+              "id": "due-2-017",
+              "testo": "In cosa pensi che andremmo più d'accordo?"
+            },
+            {
+              "id": "due-2-018",
+              "testo": "Su cosa litigheremmo di sicuro?"
+            },
+            {
+              "id": "due-2-019",
+              "testo": "Che cosa dice di me il modo in cui parlo?"
+            },
+            {
+              "id": "due-2-020",
+              "testo": "Che qualità apprezzi di più in una persona?"
+            },
+            {
+              "id": "due-2-021",
+              "testo": "Cosa dice di me il mio linguaggio del corpo?"
+            },
+            {
+              "id": "due-2-022",
+              "testo": "Se dovessi farmi un regalo solamente basandoti sul mio aspetto, cosa mi prenderesti?"
+            },
+            {
+              "id": "due-2-023",
+              "testo": "In che ambiente mi vedresti bene a fare cosa?"
+            },
+            {
+              "id": "due-2-024",
+              "testo": "Che titolo daresti a questo capitolo della tua vita?"
+            },
+            {
+              "id": "due-2-025",
+              "testo": "Cosa dice di me il mio modo di vestire?"
+            },
+            {
+              "id": "due-2-026",
+              "testo": "Come mi descriveresti a chi non mi conosce?"
+            },
+            {
+              "id": "due-2-027",
+              "testo": "Secondo te, in che situazione dormo meglio?"
+            },
+            {
+              "id": "due-2-028",
+              "testo": "Che cosa sei curioso di sapere su di me?"
+            },
+            {
+              "id": "due-2-029",
+              "testo": "Cosa ti piace di me?"
+            },
+            {
+              "id": "due-2-030",
+              "testo": "Che parte di te vedi in me?"
+            },
+            {
+              "id": "due-2-031",
+              "testo": "Secondo te, qual è il mio talento?"
+            },
+            {
+              "id": "due-2-032",
+              "testo": "Ci abbracciamo?"
+            },
+            {
+              "id": "due-2-033",
+              "testo": "Che cosa di me fai fatica a comprendere?"
+            },
+            {
+              "id": "due-2-034",
+              "testo": "Che cosa ti fa sentire subito a tuo agio con qualcuno che ti attrae?"
+            },
+            {
+              "id": "due-2-035",
+              "testo": "Qual è il dettaglio fisico o caratteriale che ti colpisce di più in una conversazione a due?"
+            },
+            {
+              "id": "due-2-036",
+              "testo": "C'è un momento della giornata in cui senti di più la mancanza di contatto?"
+            }
           ]
         },
         {
           "id": "due-3",
           "nome": "Innamoramento",
           "domande": [
-            { "id": "due-3-001", "testo": "Domanda di prova due-3-001" },
-            { "id": "due-3-002", "testo": "Domanda di prova due-3-002" },
-            { "id": "due-3-003", "testo": "Domanda di prova due-3-003" }
+            {
+              "id": "due-3-004",
+              "testo": "Quando hai capito di poterti fidare di qualcuno?"
+            },
+            {
+              "id": "due-3-005",
+              "testo": "Quale gesto quotidiano per te vale più di una dichiarazione?"
+            },
+            {
+              "id": "due-3-006",
+              "testo": "Cosa ti spaventa di più quando ti affezioni?"
+            },
+            {
+              "id": "due-3-007",
+              "testo": "Come ti accorgi che qualcuno sta diventando importante per te?"
+            },
+            {
+              "id": "due-3-008",
+              "testo": "Quale ricordo ti piacerebbe costruire con me?"
+            },
+            {
+              "id": "due-3-009",
+              "testo": "In cosa vorresti essere capito senza doverlo spiegare?"
+            },
+            {
+              "id": "due-3-010",
+              "testo": "Cosa hai imparato sull'amore da una storia finita?"
+            },
+            {
+              "id": "due-3-011",
+              "testo": "Che cosa di te non vorresti mai perdere stando con qualcuno?"
+            },
+            {
+              "id": "due-3-012",
+              "testo": "Cosa ti fa sentire scelto?"
+            },
+            {
+              "id": "due-3-013",
+              "testo": "Quanto spazio ti serve quando stai con qualcuno?"
+            },
+            {
+              "id": "due-3-014",
+              "testo": "Quale paura ti ha fatto frenare in passato?"
+            },
+            {
+              "id": "due-3-015",
+              "testo": "Che cosa significa per te esserci davvero?"
+            },
+            {
+              "id": "due-3-016",
+              "testo": "Quale parte di te mostri solo a chi ami?"
+            },
+            {
+              "id": "due-3-017",
+              "testo": "Cosa ti aspetti da qualcuno dopo un litigio?"
+            },
+            {
+              "id": "due-3-018",
+              "testo": "Che cosa vorresti che ricordassi di stasera?"
+            },
+            {
+              "id": "due-3-019",
+              "testo": "Cosa ti aiuta ad aprirti emotivamente?"
+            },
+            {
+              "id": "due-3-020",
+              "testo": "Cosa significa per te questa conversazione?"
+            },
+            {
+              "id": "due-3-021",
+              "testo": "Qual è il tuo modo di darti amore?"
+            },
+            {
+              "id": "due-3-022",
+              "testo": "Quando ti senti davvero te stesso?"
+            },
+            {
+              "id": "due-3-023",
+              "testo": "Che cosa vorresti sentirti dire più spesso?"
+            },
+            {
+              "id": "due-3-024",
+              "testo": "Che cosa non sanno gli altri di te?"
+            },
+            {
+              "id": "due-3-025",
+              "testo": "Qual è il tuo modo di dire \"ho bisogno di te\"?"
+            },
+            {
+              "id": "due-3-026",
+              "testo": "Qual è il modo migliore per starti vicino quando stai male?"
+            },
+            {
+              "id": "due-3-027",
+              "testo": "Quando hai capito per la prima volta che stavi provando qualcosa di più di una semplice attrazione?"
+            },
+            {
+              "id": "due-3-028",
+              "testo": "Qual è la paura più grande che hai quando inizi a tenere davvero a qualcuno?"
+            },
+            {
+              "id": "due-3-029",
+              "testo": "Di che cosa hai bisogno per sentirti al sicuro in una relazione?"
+            },
+            {
+              "id": "due-3-030",
+              "testo": "Qual è la cosa più piccola che un partner può fare per farti sentire davvero visto?"
+            },
+            {
+              "id": "due-3-031",
+              "testo": "Che cosa hai imparato dalle tue relazioni passate che oggi non accetteresti più?"
+            },
+            {
+              "id": "due-3-032",
+              "testo": "Quando ti accorgi che ti fidi davvero di qualcuno?"
+            },
+            {
+              "id": "due-3-033",
+              "testo": "Come cambia il tuo modo di vivere la giornata quando ti stai innamorando?"
+            }
           ]
         }
       ]
@@ -41,27 +372,658 @@
           "id": "gruppo-1",
           "nome": "Divertimento",
           "domande": [
-            { "id": "gruppo-1-001", "testo": "Domanda di prova gruppo-1-001" },
-            { "id": "gruppo-1-002", "testo": "Domanda di prova gruppo-1-002" },
-            { "id": "gruppo-1-003", "testo": "Domanda di prova gruppo-1-003" }
+            {
+              "id": "gruppo-1-004",
+              "testo": "Qual è la scusa più assurda che hai usato?"
+            },
+            {
+              "id": "gruppo-1-005",
+              "testo": "Quale legge ridicola introdurresti domani?"
+            },
+            {
+              "id": "gruppo-1-006",
+              "testo": "Se la tua vita fosse un programma TV, come si chiamerebbe?"
+            },
+            {
+              "id": "gruppo-1-007",
+              "testo": "Qual è il piatto peggiore che hai cucinato?"
+            },
+            {
+              "id": "gruppo-1-008",
+              "testo": "Chi del gruppo durerebbe meno su un'isola deserta?"
+            },
+            {
+              "id": "gruppo-1-009",
+              "testo": "Quale moda hai seguito con troppa convinzione?"
+            },
+            {
+              "id": "gruppo-1-010",
+              "testo": "Quale figuraccia del passato oggi ti fa ridere?"
+            },
+            {
+              "id": "gruppo-1-011",
+              "testo": "Quale oggetto inutile non riesci a buttare?"
+            },
+            {
+              "id": "gruppo-1-012",
+              "testo": "Chi del gruppo finirebbe per primo in un guaio?"
+            },
+            {
+              "id": "gruppo-1-013",
+              "testo": "Quale parola useresti come allarme per scappare da una festa?"
+            },
+            {
+              "id": "gruppo-1-014",
+              "testo": "Che sport olimpico inventeresti per vincere di sicuro?"
+            },
+            {
+              "id": "gruppo-1-015",
+              "testo": "Qual è l'acquisto più inutile che hai difeso con orgoglio?"
+            },
+            {
+              "id": "gruppo-1-016",
+              "testo": "Se fossi un elettrodomestico, quale saresti?"
+            },
+            {
+              "id": "gruppo-1-017",
+              "testo": "Chi del gruppo sarebbe il peggior coinquilino?"
+            },
+            {
+              "id": "gruppo-1-018",
+              "testo": "Quale ritornello ti perseguita contro la tua volontà?"
+            },
+            {
+              "id": "gruppo-1-019",
+              "testo": "Se avessi addosso un'etichetta con un'avvertenza, cosa direbbe la tua?"
+            },
+            {
+              "id": "gruppo-1-020",
+              "testo": "Chi vorresti essere per una sera?"
+            },
+            {
+              "id": "gruppo-1-021",
+              "testo": "Nella casa dei tuoi sogni, qual è la stanza più assurda che vorresti?"
+            },
+            {
+              "id": "gruppo-1-022",
+              "testo": "Che superpotere vorresti?"
+            },
+            {
+              "id": "gruppo-1-023",
+              "testo": "Se fossi un animale, che animale sarei?"
+            },
+            {
+              "id": "gruppo-1-024",
+              "testo": "Qual è la versione più imbarazzante di te nel passato?"
+            },
+            {
+              "id": "gruppo-1-025",
+              "testo": "Se potessi passare un giorno nella vita di qualcun altro, chi sceglieresti?"
+            },
+            {
+              "id": "gruppo-1-026",
+              "testo": "Il mondo finisce la prossima settimana, cosa fai?"
+            },
+            {
+              "id": "gruppo-1-027",
+              "testo": "Che personaggio interpreteresti in un film?"
+            },
+            {
+              "id": "gruppo-1-028",
+              "testo": "Qual è una cosa che non ti piace per niente, ma piace a un sacco di persone?"
+            },
+            {
+              "id": "gruppo-1-029",
+              "testo": "Qual è la figura di merda più epica a cui sei sopravvissuto?"
+            },
+            {
+              "id": "gruppo-1-030",
+              "testo": "Qual è la teoria del complotto più assurda a cui quasi credi?"
+            },
+            {
+              "id": "gruppo-1-031",
+              "testo": "Qual è l'acquisto più inutile che hai fatto di cui non ti penti minimamente?"
+            },
+            {
+              "id": "gruppo-1-032",
+              "testo": "Che canzone, se parte alle 2 di notte, ti fa alzare dalla sedia anche se sei distrutto?"
+            },
+            {
+              "id": "gruppo-1-033",
+              "testo": "Qual è la bugia più innocente e assurda a cui hai creduto da bambino?"
+            },
+            {
+              "id": "gruppo-1-034",
+              "testo": "Se dovessi sopravvivere a un'apocalisse con solo uno dei presenti qui, chi sceglieresti e perché?"
+            }
           ]
         },
         {
           "id": "gruppo-2",
           "nome": "Conoscersi",
           "domande": [
-            { "id": "gruppo-2-001", "testo": "Domanda di prova gruppo-2-001" },
-            { "id": "gruppo-2-002", "testo": "Domanda di prova gruppo-2-002" },
-            { "id": "gruppo-2-003", "testo": "Domanda di prova gruppo-2-003" }
+            {
+              "id": "gruppo-2-004",
+              "testo": "Che impressione pensi di fare a chi non ti conosce?"
+            },
+            {
+              "id": "gruppo-2-005",
+              "testo": "Cosa ti fa perdere interesse in pochi secondi?"
+            },
+            {
+              "id": "gruppo-2-006",
+              "testo": "Fai tu la prima mossa o aspetti?"
+            },
+            {
+              "id": "gruppo-2-007",
+              "testo": "Quale luogo ti fa sentire a casa, oltre a casa tua?"
+            },
+            {
+              "id": "gruppo-2-008",
+              "testo": "Quale passione vorresti avere il tempo di coltivare?"
+            },
+            {
+              "id": "gruppo-2-009",
+              "testo": "Chi ti ha insegnato qualcosa che usi ancora?"
+            },
+            {
+              "id": "gruppo-2-010",
+              "testo": "Su cosa le persone si sbagliano spesso sul tuo conto?"
+            },
+            {
+              "id": "gruppo-2-011",
+              "testo": "Quale piccola cosa può salvarti la giornata?"
+            },
+            {
+              "id": "gruppo-2-012",
+              "testo": "Quale abitudine della tua famiglia credevi fosse normale per tutti?"
+            },
+            {
+              "id": "gruppo-2-013",
+              "testo": "In cosa sei cambiato di più negli ultimi anni?"
+            },
+            {
+              "id": "gruppo-2-014",
+              "testo": "Quale posto torneresti a vedere domani?"
+            },
+            {
+              "id": "gruppo-2-015",
+              "testo": "Cosa sai fare bene che pochi immaginano?"
+            },
+            {
+              "id": "gruppo-2-016",
+              "testo": "Quale consiglio non hai seguito, e hai fatto bene?"
+            },
+            {
+              "id": "gruppo-2-017",
+              "testo": "Qual è la tua giornata ideale, dall'inizio alla fine?"
+            },
+            {
+              "id": "gruppo-2-018",
+              "testo": "Chi chiameresti per primo con una bella notizia?"
+            },
+            {
+              "id": "gruppo-2-019",
+              "testo": "Cosa ti fa sentire subito a tuo agio con qualcuno?"
+            },
+            {
+              "id": "gruppo-2-020",
+              "testo": "Quale regola personale non infrangi quasi mai?"
+            },
+            {
+              "id": "gruppo-2-021",
+              "testo": "Quale scelta rifaresti senza pensarci?"
+            },
+            {
+              "id": "gruppo-2-022",
+              "testo": "Cosa ti incuriosisce fin da bambino?"
+            },
+            {
+              "id": "gruppo-2-023",
+              "testo": "Per cosa vorresti essere ricordato dai tuoi amici?"
+            },
+            {
+              "id": "gruppo-2-024",
+              "testo": "Quale lavoro faresti per un mese, solo per provare?"
+            },
+            {
+              "id": "gruppo-2-025",
+              "testo": "Cosa ti ricarica dopo una settimana pesante?"
+            },
+            {
+              "id": "gruppo-2-026",
+              "testo": "Quale cosa hai imparato da solo e ne vai fiero?"
+            },
+            {
+              "id": "gruppo-2-027",
+              "testo": "Che cosa dice di me il modo in cui parlo?"
+            },
+            {
+              "id": "gruppo-2-028",
+              "testo": "Che qualità apprezzi di più in una persona?"
+            },
+            {
+              "id": "gruppo-2-029",
+              "testo": "Hai un'abitudine che ami mantenere?"
+            },
+            {
+              "id": "gruppo-2-030",
+              "testo": "Qual è la cosa più inspiegabile che hai vissuto?"
+            },
+            {
+              "id": "gruppo-2-031",
+              "testo": "Qual è la cosa che ti fa arrabbiare di più al mondo?"
+            },
+            {
+              "id": "gruppo-2-032",
+              "testo": "Che cosa cerchi nei tuoi amici?"
+            },
+            {
+              "id": "gruppo-2-033",
+              "testo": "Cos'è che ti fa più ridere e ricordare?"
+            },
+            {
+              "id": "gruppo-2-034",
+              "testo": "Cosa dice di me il mio linguaggio del corpo?"
+            },
+            {
+              "id": "gruppo-2-035",
+              "testo": "Se non avessi più bisogno di lavorare, cosa faresti con il tuo tempo?"
+            },
+            {
+              "id": "gruppo-2-036",
+              "testo": "Se dovessi farmi un regalo solamente basandoti sul mio aspetto, cosa mi prenderesti?"
+            },
+            {
+              "id": "gruppo-2-037",
+              "testo": "In che ambiente mi vedresti bene a fare cosa?"
+            },
+            {
+              "id": "gruppo-2-038",
+              "testo": "Che titolo daresti a questo capitolo della tua vita?"
+            },
+            {
+              "id": "gruppo-2-039",
+              "testo": "Qual è stata l'ultima volta che hai fatto qualcosa per la prima volta?"
+            },
+            {
+              "id": "gruppo-2-040",
+              "testo": "Quando sei di cattivo umore, cosa fai per stare meglio?"
+            },
+            {
+              "id": "gruppo-2-041",
+              "testo": "Cosa dice di me il mio modo di vestire?"
+            },
+            {
+              "id": "gruppo-2-042",
+              "testo": "Qual è la prima cosa che si nota di me?"
+            },
+            {
+              "id": "gruppo-2-043",
+              "testo": "Quando eri piccolo, cosa sognavi di diventare?"
+            },
+            {
+              "id": "gruppo-2-044",
+              "testo": "Quale sarebbe il lavoro perfetto per me?"
+            },
+            {
+              "id": "gruppo-2-045",
+              "testo": "Cosa va fatto almeno una volta nella vita?"
+            },
+            {
+              "id": "gruppo-2-046",
+              "testo": "Cosa ti piace fare la mattina?"
+            },
+            {
+              "id": "gruppo-2-047",
+              "testo": "Cosa ti piace fare di più in questo periodo?"
+            },
+            {
+              "id": "gruppo-2-048",
+              "testo": "Qual è la cosa che ti fa provare più orgoglio nella tua vita?"
+            },
+            {
+              "id": "gruppo-2-049",
+              "testo": "Per cosa provi gratitudine?"
+            },
+            {
+              "id": "gruppo-2-050",
+              "testo": "Come mi descriveresti a chi non mi conosce?"
+            },
+            {
+              "id": "gruppo-2-051",
+              "testo": "Secondo te, esiste il destino?"
+            },
+            {
+              "id": "gruppo-2-052",
+              "testo": "Hai mai pianto di gioia?"
+            },
+            {
+              "id": "gruppo-2-053",
+              "testo": "Qual è il tuo modo di darti amore?"
+            },
+            {
+              "id": "gruppo-2-054",
+              "testo": "Se potessi rivivere uno dei tuoi ricordi, quale sceglieresti?"
+            },
+            {
+              "id": "gruppo-2-055",
+              "testo": "Che cosa sei curioso di sapere su di me?"
+            },
+            {
+              "id": "gruppo-2-056",
+              "testo": "Cosa ti piace di me?"
+            },
+            {
+              "id": "gruppo-2-057",
+              "testo": "Quando è stata l'ultima volta in cui hai cambiato idea?"
+            },
+            {
+              "id": "gruppo-2-058",
+              "testo": "Qual è la sensazione che preferisci?"
+            },
+            {
+              "id": "gruppo-2-059",
+              "testo": "Qual è il consiglio sulla vita migliore che puoi dare?"
+            },
+            {
+              "id": "gruppo-2-060",
+              "testo": "Quando ti senti davvero te stesso?"
+            },
+            {
+              "id": "gruppo-2-061",
+              "testo": "Cosa significa per te questa conversazione?"
+            },
+            {
+              "id": "gruppo-2-062",
+              "testo": "Chi eri 5 anni fa? Cosa è cambiato?"
+            },
+            {
+              "id": "gruppo-2-063",
+              "testo": "Che parte di te vedi in me?"
+            },
+            {
+              "id": "gruppo-2-064",
+              "testo": "Qual è la tua idea di successo?"
+            },
+            {
+              "id": "gruppo-2-065",
+              "testo": "Se potessi avere tutto, come vorresti? Dove saresti? E a fare cosa?"
+            },
+            {
+              "id": "gruppo-2-066",
+              "testo": "Hai un sogno che vorresti realizzare?"
+            },
+            {
+              "id": "gruppo-2-067",
+              "testo": "Secondo te, qual è il mio talento?"
+            },
+            {
+              "id": "gruppo-2-068",
+              "testo": "A chi chiedi aiuto quando hai un problema? E perché?"
+            },
+            {
+              "id": "gruppo-2-069",
+              "testo": "Qual è la cosa più bella che un amico ha fatto per te?"
+            },
+            {
+              "id": "gruppo-2-070",
+              "testo": "Che cosa vorresti sentirti dire più spesso?"
+            },
+            {
+              "id": "gruppo-2-071",
+              "testo": "Quale evento nella tua vita ti ha reso più felice?"
+            },
+            {
+              "id": "gruppo-2-072",
+              "testo": "Che cosa ti appassiona?"
+            },
+            {
+              "id": "gruppo-2-073",
+              "testo": "Cos'è che ti fa sorridere anche solo a pensarci?"
+            },
+            {
+              "id": "gruppo-2-074",
+              "testo": "Cosa ti piace di te?"
+            },
+            {
+              "id": "gruppo-2-075",
+              "testo": "Chi ammiri nella tua vita?"
+            },
+            {
+              "id": "gruppo-2-076",
+              "testo": "Qual è una cosa che hai cambiato idea su te stesso negli ultimi tre anni?"
+            },
+            {
+              "id": "gruppo-2-077",
+              "testo": "Qual è il consiglio migliore che hai ricevuto e che non hai sempre seguito?"
+            },
+            {
+              "id": "gruppo-2-078",
+              "testo": "Cosa ti carica di più dopo una settimana pesante?"
+            }
           ]
         },
         {
           "id": "gruppo-3",
           "nome": "Senza filtri",
           "domande": [
-            { "id": "gruppo-3-001", "testo": "Domanda di prova gruppo-3-001" },
-            { "id": "gruppo-3-002", "testo": "Domanda di prova gruppo-3-002" },
-            { "id": "gruppo-3-003", "testo": "Domanda di prova gruppo-3-003" }
+            {
+              "id": "gruppo-3-004",
+              "testo": "Quale bugia racconti più spesso a te stesso?"
+            },
+            {
+              "id": "gruppo-3-005",
+              "testo": "Di chi sei stato geloso senza ammetterlo?"
+            },
+            {
+              "id": "gruppo-3-006",
+              "testo": "A chi dovresti delle scuse?"
+            },
+            {
+              "id": "gruppo-3-007",
+              "testo": "Cosa hai fatto solo per essere accettato?"
+            },
+            {
+              "id": "gruppo-3-008",
+              "testo": "Quale giudizio degli altri ti pesa ancora?"
+            },
+            {
+              "id": "gruppo-3-009",
+              "testo": "Quale rapporto rimpiangi di aver lasciato finire?"
+            },
+            {
+              "id": "gruppo-3-010",
+              "testo": "Cosa fingi che non ti importi?"
+            },
+            {
+              "id": "gruppo-3-011",
+              "testo": "Quando ti sei sentito più solo?"
+            },
+            {
+              "id": "gruppo-3-012",
+              "testo": "Quale opinione tieni per te per non litigare?"
+            },
+            {
+              "id": "gruppo-3-013",
+              "testo": "Quando hai fatto la parte della vittima sapendo di avere torto?"
+            },
+            {
+              "id": "gruppo-3-014",
+              "testo": "Quale successo di un amico ti ha dato fastidio?"
+            },
+            {
+              "id": "gruppo-3-015",
+              "testo": "Per cosa vorresti essere perdonato?"
+            },
+            {
+              "id": "gruppo-3-016",
+              "testo": "Quale versione di te reciti più spesso?"
+            },
+            {
+              "id": "gruppo-3-017",
+              "testo": "Chi hai allontanato senza spiegare il motivo?"
+            },
+            {
+              "id": "gruppo-3-018",
+              "testo": "Cosa faresti se nessuno potesse mai giudicarti?"
+            },
+            {
+              "id": "gruppo-3-019",
+              "testo": "Quale promessa fatta a te stesso hai tradito?"
+            },
+            {
+              "id": "gruppo-3-020",
+              "testo": "Di cosa ti vergogni di essere invidioso?"
+            },
+            {
+              "id": "gruppo-3-021",
+              "testo": "Quale verità su di te hai capito troppo tardi?"
+            },
+            {
+              "id": "gruppo-3-022",
+              "testo": "Quando hai finto di stare bene nel modo più convincente?"
+            },
+            {
+              "id": "gruppo-3-023",
+              "testo": "Cosa pretendi dagli altri ma non fai tu?"
+            },
+            {
+              "id": "gruppo-3-024",
+              "testo": "Quale conversazione continui a rimandare?"
+            },
+            {
+              "id": "gruppo-3-025",
+              "testo": "Per chi sei stato una delusione, secondo te?"
+            },
+            {
+              "id": "gruppo-3-026",
+              "testo": "Cosa speri che nessuno ti chieda stasera?"
+            },
+            {
+              "id": "gruppo-3-027",
+              "testo": "Cosa ti aiuta ad aprirti emotivamente?"
+            },
+            {
+              "id": "gruppo-3-028",
+              "testo": "Che cosa non sanno gli altri di te?"
+            },
+            {
+              "id": "gruppo-3-029",
+              "testo": "Che cosa è davvero faticoso per te?"
+            },
+            {
+              "id": "gruppo-3-030",
+              "testo": "In quali momenti della tua vita hai avuto paura?"
+            },
+            {
+              "id": "gruppo-3-031",
+              "testo": "Di chi ti importa davvero l'opinione?"
+            },
+            {
+              "id": "gruppo-3-032",
+              "testo": "Che cosa vorresti avere il coraggio di fare?"
+            },
+            {
+              "id": "gruppo-3-033",
+              "testo": "Quale parte della tua vita ti fa stare bene e quale ti fa soffrire?"
+            },
+            {
+              "id": "gruppo-3-034",
+              "testo": "A quale domanda stai cercando di più una risposta ultimamente?"
+            },
+            {
+              "id": "gruppo-3-035",
+              "testo": "Che cosa vorresti che succedesse nella tua vita?"
+            },
+            {
+              "id": "gruppo-3-036",
+              "testo": "Ci sono cose che fai in cui senti di sprecare il tuo tempo?"
+            },
+            {
+              "id": "gruppo-3-037",
+              "testo": "Qual è la decisione più importante che hai preso nella tua vita?"
+            },
+            {
+              "id": "gruppo-3-038",
+              "testo": "Come ti fa sentire pensare al tuo futuro?"
+            },
+            {
+              "id": "gruppo-3-039",
+              "testo": "Qual è l'errore più grande che hai fatto?"
+            },
+            {
+              "id": "gruppo-3-040",
+              "testo": "Che cosa di me fai fatica a comprendere?"
+            },
+            {
+              "id": "gruppo-3-041",
+              "testo": "Qual è stato il momento della tua vita in cui hai sofferto di più?"
+            },
+            {
+              "id": "gruppo-3-042",
+              "testo": "Di cosa hai bisogno in questo periodo?"
+            },
+            {
+              "id": "gruppo-3-043",
+              "testo": "Quale frase ti ferirebbe di più sentir dire?"
+            },
+            {
+              "id": "gruppo-3-044",
+              "testo": "Cosa ti fa sentire al sicuro?"
+            },
+            {
+              "id": "gruppo-3-045",
+              "testo": "Di cosa fai fatica a parlare?"
+            },
+            {
+              "id": "gruppo-3-046",
+              "testo": "Di cosa non parli mai ma è spesso tra i tuoi pensieri?"
+            },
+            {
+              "id": "gruppo-3-047",
+              "testo": "Quando è stata l'ultima volta che hai pianto?"
+            },
+            {
+              "id": "gruppo-3-048",
+              "testo": "Qual è il tuo modo di dire \"ho bisogno di te\"?"
+            },
+            {
+              "id": "gruppo-3-049",
+              "testo": "Cosa non ti piace di te?"
+            },
+            {
+              "id": "gruppo-3-050",
+              "testo": "Hai mai vissuto una grande delusione?"
+            },
+            {
+              "id": "gruppo-3-051",
+              "testo": "Come descriveresti la tua relazione con te stesso?"
+            },
+            {
+              "id": "gruppo-3-052",
+              "testo": "Qual è il modo migliore per starti vicino quando stai male?"
+            },
+            {
+              "id": "gruppo-3-053",
+              "testo": "C'è qualcosa che stai cercando di cambiare dentro di te?"
+            },
+            {
+              "id": "gruppo-3-054",
+              "testo": "Ti sei mai reso conto che qualcosa nella tua vita non faceva per te?"
+            },
+            {
+              "id": "gruppo-3-055",
+              "testo": "Qual è il giudizio che hai dato su qualcuno qui che oggi ritratteresti?"
+            },
+            {
+              "id": "gruppo-3-056",
+              "testo": "Qual è la bugia bianca che dici più spesso per evitare rogne?"
+            },
+            {
+              "id": "gruppo-3-057",
+              "testo": "C'è una scelta del passato di cui ti vergogni ancora un po'?"
+            }
           ]
         }
       ]
