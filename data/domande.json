@@ -1,0 +1,70 @@
+{
+  "mazzi": [
+    {
+      "id": "due",
+      "nome": "In due",
+      "livelli": [
+        {
+          "id": "due-1",
+          "nome": "Aggancio",
+          "domande": [
+            { "id": "due-1-001", "testo": "Domanda di prova due-1-001" },
+            { "id": "due-1-002", "testo": "Domanda di prova due-1-002" },
+            { "id": "due-1-003", "testo": "Domanda di prova due-1-003" }
+          ]
+        },
+        {
+          "id": "due-2",
+          "nome": "Intesa",
+          "domande": [
+            { "id": "due-2-001", "testo": "Domanda di prova due-2-001" },
+            { "id": "due-2-002", "testo": "Domanda di prova due-2-002" },
+            { "id": "due-2-003", "testo": "Domanda di prova due-2-003" }
+          ]
+        },
+        {
+          "id": "due-3",
+          "nome": "Innamoramento",
+          "domande": [
+            { "id": "due-3-001", "testo": "Domanda di prova due-3-001" },
+            { "id": "due-3-002", "testo": "Domanda di prova due-3-002" },
+            { "id": "due-3-003", "testo": "Domanda di prova due-3-003" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gruppo",
+      "nome": "Gruppo",
+      "livelli": [
+        {
+          "id": "gruppo-1",
+          "nome": "Divertimento",
+          "domande": [
+            { "id": "gruppo-1-001", "testo": "Domanda di prova gruppo-1-001" },
+            { "id": "gruppo-1-002", "testo": "Domanda di prova gruppo-1-002" },
+            { "id": "gruppo-1-003", "testo": "Domanda di prova gruppo-1-003" }
+          ]
+        },
+        {
+          "id": "gruppo-2",
+          "nome": "Conoscersi",
+          "domande": [
+            { "id": "gruppo-2-001", "testo": "Domanda di prova gruppo-2-001" },
+            { "id": "gruppo-2-002", "testo": "Domanda di prova gruppo-2-002" },
+            { "id": "gruppo-2-003", "testo": "Domanda di prova gruppo-2-003" }
+          ]
+        },
+        {
+          "id": "gruppo-3",
+          "nome": "Senza filtri",
+          "domande": [
+            { "id": "gruppo-3-001", "testo": "Domanda di prova gruppo-3-001" },
+            { "id": "gruppo-3-002", "testo": "Domanda di prova gruppo-3-002" },
+            { "id": "gruppo-3-003", "testo": "Domanda di prova gruppo-3-003" }
+          ]
+        }
+      ]
+    }
+  ]
+}
