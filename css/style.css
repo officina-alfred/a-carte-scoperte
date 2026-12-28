@@ -1,0 +1,86 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #151515;
+  color: #f5f1e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #151515;
+}
+
+.app {
+  width: min(100% - 2rem, 34rem);
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(1.8rem, 8vw, 2.5rem);
+}
+
+h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+}
+
+.sottotitolo {
+  margin: 0 0 1.25rem;
+  color: #d4c8b6;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.scelte {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.pulsante {
+  display: block;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.9rem 1rem;
+  border: 2px solid #c89d63;
+  border-radius: 0.75rem;
+  background: #25221e;
+  color: #fff8ed;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pulsante:hover,
+.pulsante:focus-visible {
+  background: #3a3024;
+}
+
+.pulsante:focus-visible {
+  outline: 3px solid #f5d49e;
+  outline-offset: 3px;
+}
+
+.errore {
+  padding: 1rem;
+  border: 1px solid #ff8b8b;
+  border-radius: 0.75rem;
+  color: #ffb4b4;
+  text-align: center;
+}
