@@ -3,20 +3,24 @@
     {
       "id": "due",
       "nome": "In due",
+      "emoji": "❤️",
       "livelli": [
         {
           "id": "due-1",
           "nome": "Aggancio",
+          "emoji": "👀",
           "file": "data/due-1.json"
         },
         {
           "id": "due-2",
           "nome": "Intesa",
+          "emoji": "🔥",
           "file": "data/due-2.json"
         },
         {
           "id": "due-3",
           "nome": "Innamoramento",
+          "emoji": "💞",
           "file": "data/due-3.json"
         }
       ]
@@ -24,20 +28,24 @@
     {
       "id": "gruppo",
       "nome": "Gruppo",
+      "emoji": "👥",
       "livelli": [
         {
           "id": "gruppo-1",
           "nome": "Divertimento",
+          "emoji": "🎉",
           "file": "data/gruppo-1.json"
         },
         {
           "id": "gruppo-2",
           "nome": "Conoscersi",
+          "emoji": "🤝",
           "file": "data/gruppo-2.json"
         },
         {
           "id": "gruppo-3",
           "nome": "Senza filtri",
+          "emoji": "🎭",
           "file": "data/gruppo-3.json"
         }
       ]

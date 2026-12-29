@@ -187,7 +187,7 @@ function mostraSchermata() {
     contenuto.append(creaElemento("h2", "Scegli il mazzo"));
     const elenco = creaElemento("div", null, "scelte");
     mazzi.forEach((mazzo) => {
-      aggiungiPulsante(elenco, mazzo.nome, () => {
+      aggiungiPulsante(elenco, `${mazzo.emoji} ${mazzo.nome}`, () => {
         impostaHash(`#livelli/${encodeURIComponent(mazzo.id)}`);
       });
     });
@@ -197,7 +197,7 @@ function mostraSchermata() {
     contenuto.append(creaElemento("p", percorso.mazzo.nome, "sottotitolo"));
     const elenco = creaElemento("div", null, "scelte");
     percorso.mazzo.livelli.forEach((livello) => {
-      aggiungiPulsante(elenco, livello.nome, () => {
+      aggiungiPulsante(elenco, `${livello.emoji} ${livello.nome}`, () => {
         impostaHash(
           `#carte/${encodeURIComponent(percorso.mazzo.id)}/${encodeURIComponent(livello.id)}`
         );
@@ -208,7 +208,9 @@ function mostraSchermata() {
       tornaIndietro("#mazzi");
     });
   } else {
-    contenuto.append(creaElemento("h2", percorso.livello.nome));
+    contenuto.append(
+      creaElemento("h2", `${percorso.livello.emoji} ${percorso.livello.nome}`)
+    );
     const domandaIniziale = scegliDomanda(percorso.livello);
     if (!domandaIniziale) {
       contenuto.append(
@@ -217,18 +219,45 @@ function mostraSchermata() {
     } else {
       let domandaCorrente = domandaIniziale;
       let girata = false;
-      const testoCarta = creaElemento("span", "Tocca per girare", "carta-testo");
+      const testoDomanda = creaElemento("span", null, "domanda-testo");
+      const fronte = creaElemento("span", null, "carta-fronte");
+      fronte.setAttribute("aria-hidden", "true");
+      const contenutoFronte = creaElemento("span", null, "fronte-contenuto");
+      const etichettaFronte = creaElemento(
+        "span",
+        "A CARTE SCOPERTE",
+        "etichetta-fronte"
+      );
+      contenutoFronte.append(testoDomanda, etichettaFronte);
+      fronte.append(contenutoFronte);
+
+      const retro = creaElemento("span", null, "carta-retro");
+      retro.setAttribute("aria-hidden", "true");
+      retro.innerHTML = `
+        <svg class="logo-carte" viewBox="0 0 96 84" aria-hidden="true" focusable="false">
+          <rect x="13" y="13" width="47" height="62" rx="5" transform="rotate(-12 36.5 44)" />
+          <rect x="38" y="9" width="47" height="62" rx="5" transform="rotate(10 61.5 40)" />
+          <path d="M49 42 56 35 63 42 56 49Z" />
+        </svg>
+        <span class="titolo-retro">A carte scoperte</span>
+        <span class="invito-retro">Tocca per girare</span>
+      `;
+
+      const internoCarta = creaElemento("span", null, "carta-interno");
+      internoCarta.append(retro, fronte);
       const carta = creaElemento("button", null, "carta");
       carta.type = "button";
+      carta.setAttribute("aria-label", "Carta coperta. Tocca per girare");
       carta.setAttribute("aria-pressed", "false");
-      carta.append(testoCarta);
+      carta.append(internoCarta);
       carta.addEventListener("click", () => {
         if (girata) {
           return;
         }
         girata = true;
         segnaVista(percorso.livello.id, domandaCorrente);
-        testoCarta.textContent = domandaCorrente.testo;
+        testoDomanda.textContent = domandaCorrente.testo;
+        carta.setAttribute("aria-label", domandaCorrente.testo);
         carta.classList.add("girata");
         carta.setAttribute("aria-pressed", "true");
       });
@@ -237,7 +266,8 @@ function mostraSchermata() {
         segnaVista(percorso.livello.id, domandaCorrente);
         domandaCorrente = scegliDomanda(percorso.livello);
         girata = false;
-        testoCarta.textContent = "Tocca per girare";
+        testoDomanda.textContent = "";
+        carta.setAttribute("aria-label", "Carta coperta. Tocca per girare");
         carta.classList.remove("girata");
         carta.setAttribute("aria-pressed", "false");
       });
@@ -285,6 +315,8 @@ function indiceValido(indice) {
         mazzo.id.length > 0 &&
         typeof mazzo.nome === "string" &&
         mazzo.nome.length > 0 &&
+        typeof mazzo.emoji === "string" &&
+        mazzo.emoji.length > 0 &&
         Array.isArray(mazzo.livelli) &&
         mazzo.livelli.every(
           (livello) =>
@@ -294,6 +326,8 @@ function indiceValido(indice) {
             livello.id.length > 0 &&
             typeof livello.nome === "string" &&
             livello.nome.length > 0 &&
+            typeof livello.emoji === "string" &&
+            livello.emoji.length > 0 &&
             typeof livello.file === "string" &&
             livello.file.length > 0
         )
